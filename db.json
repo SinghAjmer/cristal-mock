@@ -1,0 +1,18 @@
+{
+  "projects": [
+    {
+      "id": 1001,
+      "ProjectName": "Payments Platform",
+      "Owner": "alice@contoso.com",
+      "CostCenter": "CC-4521",
+      "Environment": "Dev"
+    },
+    {
+      "id": 1002,
+      "ProjectName": "Data Lake Migration",
+      "Owner": "bob@contoso.com",
+      "CostCenter": "CC-7788",
+      "Environment": "Prod"
+    }
+  ]
+}
