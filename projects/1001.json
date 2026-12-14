@@ -1,0 +1,7 @@
+{
+  "id": 1001,
+  "ProjectName": "Payments Platform",
+  "Owner": "alice@contoso.com",
+  "CostCenter": "CC-4521",
+  "Environment": "Dev"
+}
